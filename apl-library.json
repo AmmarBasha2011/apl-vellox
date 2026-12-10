@@ -3,7 +3,7 @@
  "package": "vellox",
  "version": "1.0.0",
  "title": "مكتبة vellox للغة APL",
- "description": "مكتبة vellox للغة APL. كلمات عربية للغة APL تلف حزمة vellox.",
+ "description": "تشغيل تطبيقات ASGI على دوال GCP بأسماء عربية: الطلبات والاستجابات.",
  "entry": "vellox_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
